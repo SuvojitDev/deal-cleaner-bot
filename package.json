@@ -1,0 +1,35 @@
+{
+  "name": "telegram-cleaner-bot",
+  "version": "1.0.0",
+  "description": "This bot is designed to clean affiliate links and give real links to the users.",
+  "main": "bot.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon bot.js",
+    "start": "node bot.js"
+  },
+  "keywords": [
+    "telegram-bot",
+    "telegram",
+    "url-cleaner",
+    "affiliate-link-remover",
+    "link-expander",
+    "url-expander",
+    "nodejs",
+    "javascript",
+    "deal-bot",
+    "affiliate-cleaner",
+    "url-parser",
+    "redirect-resolver",
+    "offer-bot",
+    "link-resolver",
+    "telegram-group-bot"
+  ],
+  "author": "Suvojit Modak",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "dotenv": "^17.4.2",
+    "nodemon": "^3.1.14"
+  }
+}
